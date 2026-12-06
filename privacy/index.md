@@ -10,8 +10,8 @@ title: Gizlilik politikası · Privacy policy
 
 Son güncelleme: 6 Aralık 2026
 
-Bu politika, Güzellik Salonu oyununun ("oyun") hangi bilgileri kullandığını ve neden kullandığını anlatır. Bu metinde "biz",
-oyunu geliştiren ve yayınlayan ekiptir.
+Bu politika, Güzellik Salonu oyununun ("oyun") hangi bilgileri kullandığını ve neden kullandığını anlatır. Oyunu Ali Rıza
+Yüksektepe ("biz") geliştirir ve yayınlar.
 
 ### Kısaca
 
@@ -90,8 +90,8 @@ Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir.
 
 Last updated: December 6, 2026
 
-This policy explains what information the Güzellik Salonu game ("the game") uses and why. In this policy, "we" means
-the team that develops and publishes the game.
+This policy explains what information the Güzellik Salonu game ("the game") uses and why. The game is developed and
+published by Ali Rıza Yüksektepe ("we").
 
 ### In short
 

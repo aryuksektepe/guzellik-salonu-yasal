@@ -10,8 +10,8 @@ title: Kullanım şartları · Terms of use
 
 Son güncelleme: 6 Aralık 2026
 
-Güzellik Salonu oyununu ("oyun") indirerek ya da oynayarak bu şartları kabul etmiş olursun. Bu metinde "biz", oyunu
-geliştiren ve yayınlayan ekiptir.
+Güzellik Salonu oyununu ("oyun") indirerek ya da oynayarak bu şartları kabul etmiş olursun. Oyunu Ali Rıza Yüksektepe
+("biz") geliştirir ve yayınlar.
 
 ### Apple'ın standart lisans sözleşmesi
 
@@ -72,8 +72,8 @@ Bu şartlar değişirse bu sayfa güncellenir ve üstteki tarih değişir. Deği
 
 Last updated: December 6, 2026
 
-By downloading or playing the Güzellik Salonu game ("the game") you agree to these terms. In these terms, "we" means
-the team that develops and publishes the game.
+By downloading or playing the Güzellik Salonu game ("the game") you agree to these terms. The game is developed and
+published by Ali Rıza Yüksektepe ("we").
 
 ### Apple's standard license agreement
 
