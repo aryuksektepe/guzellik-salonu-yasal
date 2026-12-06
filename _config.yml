@@ -1,0 +1,5 @@
+title: Güzellik Salonu
+description: Kullanım şartları ve gizlilik politikası · Terms of use and privacy policy
+theme: jekyll-theme-primer
+exclude:
+  - README.md
