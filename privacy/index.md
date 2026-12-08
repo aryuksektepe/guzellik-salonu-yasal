@@ -8,7 +8,7 @@ title: Gizlilik politikası · Privacy policy
 
 ## Gizlilik politikası
 
-Son güncelleme: 6 Aralık 2026
+Son güncelleme: 8 Aralık 2026
 
 Bu politika, Güzellik Salonu oyununun ("oyun") hangi bilgileri kullandığını ve neden kullandığını anlatır. Oyunu Ali Rıza
 Yüksektepe ("biz") geliştirir ve yayınlar.
@@ -27,17 +27,19 @@ Yüksektepe ("biz") geliştirir ve yayınlar.
 **Oyun kaydı.** Oyuncu adın, ilerlemen, salonun ve ayarların cihazında saklanır. iCloud yedeği açıksa kayıt Apple'ın
 iCloud hizmetiyle, yalnızca senin hesabındaki özel alanda saklanır. Bu bilgilere biz erişemeyiz.
 
-**Anonim oyun olayları.** Oyunun nerede zorlaştığını ve hangi özelliklerin kullanıldığını anlamak için TelemetryDeck
-hizmetiyle oyun olayları göndeririz: hangi kademeye geçtiğin, hangi ekranın açıldığı, oyunun dili, uygulama sürümü ve
-cihaz türü gibi. Olaylarda adın, oyuncu adın ya da reklam kimliğin bulunmaz. TelemetryDeck cihazı tanımak için rastgele
-bir kimliği geri döndürülemez biçimde karıştırarak (hash) kullanır; bu kimlikten kim olduğun çıkarılamaz.
+**Anonim oyun olayları.** Oyunun nerede zorlaştığını ve hangi özelliklerin kullanıldığını anlamak için oyun olaylarını
+Apple'ın iCloud hizmetiyle (CloudKit) oyunun kendi veritabanına göndeririz. Bir olayda şunlar bulunur: ne olduğu ("ilk
+iş günü bitti", "mağaza açıldı" gibi) ve ayrıntısı, günü, oyunun dili, uygulama sürümü ve oyun her açıldığında yeniden
+üretilen rastgele bir numara. Adın, oyuncu adın, cihaz kimliğin ya da reklam kimliğin gönderilmez. Olaylar yalnızca
+cihazın iCloud'a giriş yapmışsa gider; Apple her kaydı yazan iCloud kullanıcısını bu uygulamaya özel, adını içermeyen
+bir numarayla tutar. Biz bu numarayı kullanmayız ve olayları kimseyle eşleştirmeyiz.
 
-**Çeviri hatası bildirimi.** Ayarlar'daki "Çeviri hatası bildir" ekranına yazdığın metin, oyunun diliyle birlikte aynı
-anonim olay hizmetiyle bize gelir. Bu alana kişisel bilgi yazma.
+**Çeviri hatası bildirimi.** Ayarlar'daki "Çeviri hatası bildir" ekranına yazdığın metin, oyunun diliyle birlikte
+anonim oyun olaylarıyla aynı yoldan bize gelir. Bu alana kişisel bilgi yazma.
 
 **Ödüllü reklamlar.** Reklamı yalnızca sen istediğinde izlersin; oyun reklamı zorla açmaz. Reklamları Google AdMob
-gösterir. AdMob reklamı göstermek, ölçmek ve kötüye kullanımı önlemek için cihaz bilgisi, IP adresi ve kabaca konum gibi
-bilgileri kullanabilir. iOS, uygulamalar arasında izlemeye izin verip vermeyeceğini sorar (App Tracking Transparency).
+gösterir. AdMob reklamı göstermek, ölçmek ve kötüye kullanımı önlemek için cihaz bilgisi, IP adresi, kabaca konum,
+gördüğün reklamlar ve çökme ile performans bilgisi gibi bilgileri kullanabilir. iOS, uygulamalar arasında izlemeye izin verip vermeyeceğini sorar (App Tracking Transparency).
 İzin vermezsen reklam kimliğin AdMob ile paylaşılmaz ve reklamlar kişiselleştirilmez. Avrupa Ekonomik Alanı, Birleşik
 Krallık ve İsviçre'de Google'ın onay penceresi (UMP) de gösterilir. Google'ın verileri nasıl kullandığı:
 <https://policies.google.com/technologies/partner-sites>
@@ -57,7 +59,7 @@ yapılır, metin bize ya da başka bir yere gönderilmez.
 ### Kimlerle paylaşılır
 
 Bilgiler yalnızca yukarıdaki hizmet sağlayıcılarla, yazılan amaçlar için paylaşılır: Apple (iCloud, Game Center, App
-Store), Google (AdMob), RevenueCat ve TelemetryDeck. Bilgilerini satmayız.
+Store), Google (AdMob) ve RevenueCat. Bilgilerini satmayız.
 
 ### Saklama süresi
 
@@ -88,7 +90,7 @@ Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir.
 
 ## Privacy policy
 
-Last updated: December 6, 2026
+Last updated: December 8, 2026
 
 This policy explains what information the Güzellik Salonu game ("the game") uses and why. The game is developed and
 published by Ali Rıza Yüksektepe ("we").
@@ -107,16 +109,20 @@ published by Ali Rıza Yüksektepe ("we").
 **Your save.** Your player name, progress, salon and settings are stored on your device. If iCloud backup is on, the
 save is stored with Apple's iCloud in your account's private area. We have no access to it.
 
-**Anonymous game events.** To understand where the game gets hard and which features are used, we send game events with
-TelemetryDeck: for example which career tier you reached, which screen opened, the game language, app version and device
-type. Events never include your name, your player name or your advertising identifier. TelemetryDeck recognizes a
-device by an irreversibly hashed random identifier; it can't be traced back to you.
+**Anonymous game events.** To understand where the game gets hard and which features are used, we send game events
+through Apple's iCloud service (CloudKit) to the game's own database. An event contains what happened (such as "first
+workday finished" or "store opened") and its details, the day, the game language, the app version and a random number
+that is generated anew each time the game opens. Your name, player name, device identifier and advertising identifier
+are never sent. Events are only sent if your device is signed in to iCloud; Apple records the iCloud user who wrote
+each record as a number that is specific to this app and contains no name. We don't use that number and we don't match
+events to anyone.
 
-**Translation reports.** Text you type into "Report a translation error" in Settings is sent to us through the same
-anonymous event service, together with the game language. Please don't type personal information there.
+**Translation reports.** Text you type into "Report a translation error" in Settings reaches us the same way as the
+anonymous game events, together with the game language. Please don't type personal information there.
 
 **Rewarded ads.** You only watch an ad when you choose to; the game never forces one. Ads are served by Google AdMob,
-which may use device information, IP address and approximate location to show and measure ads and to prevent fraud. iOS
+which may use device information, IP address, approximate location, the ads you've seen and crash and performance
+information to show and measure ads and to prevent fraud. iOS
 asks whether you allow tracking across apps (App Tracking Transparency). If you don't, your advertising identifier is
 not shared with AdMob and ads are not personalized. In the European Economic Area, the UK and Switzerland, Google's
 consent form (UMP) is also shown. How Google uses data: <https://policies.google.com/technologies/partner-sites>
@@ -137,7 +143,7 @@ happens on your device; the text isn't sent to us or anywhere else.
 ### Who we share with
 
 Information is shared only with the service providers above, for the purposes described: Apple (iCloud, Game Center, App
-Store), Google (AdMob), RevenueCat and TelemetryDeck. We don't sell your information.
+Store), Google (AdMob) and RevenueCat. We don't sell your information.
 
 ### How long we keep it
 
